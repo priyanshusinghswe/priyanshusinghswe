@@ -4,20 +4,38 @@
 
   <br/><br/>
 
-  <p>
-    <a href="https://bookstayora.in" target="_blank">
-      <img src="https://img.shields.io/badge/Live%20App-bookstayora.in-0B1020?style=flat-square&logo=cloudflare&logoColor=4CC9F0&labelColor=131A2E" alt="Live at bookstayora.in" />
-    </a>
-    <a href="https://www.linkedin.com/in/priyanshusinghswe/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-priyanshusinghswe-0B1020?style=flat-square&logo=linkedin&logoColor=4CC9F0&labelColor=131A2E" alt="LinkedIn" />
-    </a>
-    <a href="https://leetcode.com/u/LeetwithPriyanshu" target="_blank">
-      <img src="https://img.shields.io/badge/LeetCode-LeetwithPriyanshu-0B1020?style=flat-square&logo=leetcode&logoColor=4FE3B8&labelColor=131A2E" alt="LeetCode" />
-    </a>
-    <a href="mailto:priyanshu.singhswe2028@gmail.com">
-      <img src="https://img.shields.io/badge/Email-priyanshu.singhswe2028-0B1020?style=flat-square&logo=gmail&logoColor=F5F7FB&labelColor=131A2E" alt="Email" />
-    </a>
-  </p>
+  <table>
+    <tr>
+      <td align="center" width="180">
+        <a href="https://bookstayora.in" target="_blank">
+          <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="42" height="42" alt="Live App" /><br/>
+          <strong>Live App</strong><br/>
+          <sub>bookstayora.in</sub>
+        </a>
+      </td>
+      <td align="center" width="180">
+        <a href="https://www.linkedin.com/in/priyanshusinghswe/" target="_blank">
+          <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" height="42" alt="LinkedIn" /><br/>
+          <strong>LinkedIn</strong><br/>
+          <sub>priyanshusinghswe</sub>
+        </a>
+      </td>
+      <td align="center" width="180">
+        <a href="https://leetcode.com/u/LeetwithPriyanshu" target="_blank">
+          <img src="https://img.shields.io/badge/-242938?style=for-the-badge&logo=leetcode&logoColor=FFA116" height="42" alt="LeetCode" /><br/>
+          <strong>LeetCode</strong><br/>
+          <sub>LeetwithPriyanshu</sub>
+        </a>
+      </td>
+      <td align="center" width="220">
+        <a href="mailto:priyanshu.singhswe2028@gmail.com">
+          <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="42" height="42" alt="Gmail" /><br/>
+          <strong>Gmail</strong><br/>
+          <sub>priyanshu.singhswe2028@gmail.com</sub>
+        </a>
+      </td>
+    </tr>
+  </table>
 
 </div>
 
@@ -76,6 +94,12 @@
     </td>
   </tr>
 </table>
+
+## GitHub Contributions
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=priyanshusinghswe&background=0B1020&border=25304D&stroke=25304D&ring=4CC9F0&fire=4FE3B8&currStreakNum=F5F7FB&sideNums=F5F7FB&currStreakLabel=4CC9F0&sideLabels=94A3B8&dates=64748B&border_radius=0" alt="GitHub Total Contributions and Streak" />
+</div>
 
 ## Quotes I Build By
 
