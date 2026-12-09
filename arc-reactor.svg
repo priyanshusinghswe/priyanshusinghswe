@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Iron Man Arc Reactor">
+  <!-- Midnight Square Tile -->
+  <rect width="48" height="48" fill="#131A2E" />
+
+  <!-- Outer Reactor Housing -->
+  <circle cx="24" cy="24" r="16.5" fill="#0B1020" stroke="#25304D" stroke-width="1.5" />
+
+  <!-- Glowing Palladium Ring -->
+  <circle cx="24" cy="24" r="13.5" fill="none" stroke="#4CC9F0" stroke-width="3.2" />
+
+  <!-- 10 Radial Magnetic Coils -->
+  <circle cx="24" cy="24" r="13.5" fill="none" stroke="#0B1020" stroke-width="4" stroke-dasharray="2.1 6.38" />
+
+  <!-- Inner Core Chamber -->
+  <circle cx="24" cy="24" r="9.4" fill="#0B1020" stroke="#4CC9F0" stroke-width="1" stroke-opacity="0.8" />
+  <circle cx="24" cy="24" r="7.2" fill="#4CC9F0" fill-opacity="0.28" />
+
+  <!-- 3 Reactor Support Struts -->
+  <line x1="24" y1="28.8" x2="24" y2="33.4" stroke="#4CC9F0" stroke-width="1.4" />
+  <line x1="19.8" y1="21.6" x2="15.8" y2="19.3" stroke="#4CC9F0" stroke-width="1.4" />
+  <line x1="28.2" y1="21.6" x2="32.2" y2="19.3" stroke="#4CC9F0" stroke-width="1.4" />
+
+  <!-- Bright Arc Core -->
+  <circle cx="24" cy="24" r="4.8" fill="#E8FAFF" stroke="#4CC9F0" stroke-width="1.3" />
+</svg>
