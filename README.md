@@ -21,14 +21,19 @@
 
 </div>
 
-## Overview
+## Vision & Interests
 
-* Pursuing a **Bachelor's degree in Data Science and Artificial Intelligence** at **Indian Institute of Technology Guwahati** (2024 to 2028).
-* Focused on backend architecture, concurrency safe relational databases, caching, application security, and containerized cloud deployments.
-* Solved **200+ Data Structures and Algorithms problems** across LeetCode and GeeksforGeeks and competed in **Goldman Sachs**, **Adobe**, and **Flipkart GRiD 7.0** coding rounds.
-* Creator of [**Stayora**](https://bookstayora.in), a live hospitality marketplace engineered with Node.js 24, Express 5, MySQL 8.0, Redis, Docker, and Azure Container Apps.
+* **Engineering for Production:** Obsessed with turning ideas into live, battle tested software instead of toy demos.
+* **Backend & Systems Architecture:** Deeply interested in relational database internals, concurrency control, distributed caching, application security, and cloud infrastructure.
+* **Algorithmic Thinking:** Passionate about sharp problem solving in C++ and building fast, clean, predictable codebases.
 
-## Tech Stack
+## Goals
+
+* Architect high throughput, resilient backend systems and cloud native infrastructure from first principles.
+* Keep shipping real products with strong security, zero guesswork engineering, and clean user experiences.
+* Push deeper into distributed systems, systems programming, and applied AI engineering.
+
+## Technologies
 
 <table>
   <tr>
@@ -75,6 +80,15 @@
 ## Quotes I Build By
 
 <table>
+  <tr>
+    <td align="center" width="76">
+      <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=react&logoColor=4CC9F0" height="38" alt="Stark Industries" />
+    </td>
+    <td>
+      <em>"Sometimes you gotta run before you can walk."</em><br/>
+      <strong>Tony Stark</strong>, Iron Man
+    </td>
+  </tr>
   <tr>
     <td align="center" width="76">
       <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=apple&logoColor=F5F7FB" height="38" alt="Apple" />
