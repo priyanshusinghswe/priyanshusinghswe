@@ -82,10 +82,10 @@
 <table>
   <tr>
     <td align="center" width="76">
-      <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=react&logoColor=4CC9F0" height="38" alt="Stark Industries" />
+      <img src="./arc-reactor.svg" width="38" height="38" alt="Arc Reactor" />
     </td>
     <td>
-      <em>"Sometimes you gotta run before you can walk."</em><br/>
+      <em>"No amount of money ever bought a second of time."</em><br/>
       <strong>Tony Stark</strong>, Iron Man
     </td>
   </tr>
