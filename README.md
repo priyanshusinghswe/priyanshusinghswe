@@ -1,180 +1,105 @@
 <div align="center">
 
-  <!-- Custom Animated Header (Shimmer + Aurora + Rotating Taglines) -->
-  <a href="https://github.com/priyanshu23216">
-    <img width="100%" src="./assets/apple-hero.svg" alt="Priyanshu Singh - Full Stack Developer" />
-  </a>
+  <img width="100%" src="./banner.svg" alt="Priyanshu Singh Hallmark Midnight Banner" />
 
   <br/><br/>
 
-  <!-- Action Pills -->
-  <a href="https://www.linkedin.com/in/priyanshu-singh-97a4782ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-0071E3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/priyanshu23216">
-    <img src="https://img.shields.io/badge/GitHub-1D1D1F?style=for-the-badge&logo=github&logoColor=F5F5F7" alt="GitHub" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=priyanshu23216&label=PROFILE%20VIEWS&color=1D1D1F&style=for-the-badge" alt="Profile Views" />
+  <p>
+    <a href="https://bookstayora.in" target="_blank">
+      <img src="https://img.shields.io/badge/Live%20App-bookstayora.in-0B1020?style=flat-square&logo=cloudflare&logoColor=4CC9F0&labelColor=131A2E" alt="Live at bookstayora.in" />
+    </a>
+    <a href="https://www.linkedin.com/in/priyanshusinghswe/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-priyanshusinghswe-0B1020?style=flat-square&logo=linkedin&logoColor=4CC9F0&labelColor=131A2E" alt="LinkedIn" />
+    </a>
+    <a href="https://leetcode.com/u/LeetwithPriyanshu" target="_blank">
+      <img src="https://img.shields.io/badge/LeetCode-LeetwithPriyanshu-0B1020?style=flat-square&logo=leetcode&logoColor=4FE3B8&labelColor=131A2E" alt="LeetCode" />
+    </a>
+    <a href="mailto:priyanshu.singhswe2028@gmail.com">
+      <img src="https://img.shields.io/badge/Email-priyanshu.singhswe2028-0B1020?style=flat-square&logo=gmail&logoColor=F5F7FB&labelColor=131A2E" alt="Email" />
+    </a>
+  </p>
 
 </div>
 
-<br/>
+## Overview
 
----
+* Pursuing a **Bachelor's degree in Data Science and Artificial Intelligence** at **Indian Institute of Technology Guwahati** (2024 to 2028).
+* Focused on backend architecture, concurrency safe relational databases, caching, application security, and containerized cloud deployments.
+* Solved **200+ Data Structures and Algorithms problems** across LeetCode and GeeksforGeeks and competed in **Goldman Sachs**, **Adobe**, and **Flipkart GRiD 7.0** coding rounds.
+* Creator of [**Stayora**](https://bookstayora.in), a live hospitality marketplace engineered with Node.js 24, Express 5, MySQL 8.0, Redis, Docker, and Azure Container Apps.
 
-<div align="center">
-  <h2>Engineering Philosophy</h2>
-  <p><em>Simple on the surface. Rigorous underneath.</em></p>
-</div>
+## Tech Stack
 
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Full-Stack Systems</h4>
-      End-to-end web products engineered with <strong>React</strong>, crisp minimalist UI/UX, modular <strong>Node.js &amp; Express</strong> backends, and strict <strong>Zod</strong> schema validation.
-    </td>
-    <td width="50%" valign="top">
-      <h4>Databases &amp; Caching</h4>
-      ACID-safe relational systems in <strong>MySQL</strong> (transactions, row-level locking), document models in <strong>MongoDB</strong>, and sub-millisecond <strong>Redis</strong> caching &amp; Lua rate limiters.
+    <td width="220"><strong>Languages &amp; Web</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=cpp,c,py,js,html,css&theme=dark" height="40" alt="C++, C, Python, JavaScript, HTML5, CSS3" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Security-First Design</h4>
-      Defense-in-depth pipelines with <strong>Passport.js</strong>, synchronizer-token CSRF, fail-closed Origin checks, isolated OTP sessions, RBAC, and magic-byte image validation.
+    <td><strong>Backend &amp; Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,redis,mongodb&theme=dark" height="40" alt="Node.js, Express, MySQL, Redis, MongoDB" />
     </td>
-    <td width="50%" valign="top">
-      <h4>C++ DSA &amp; Cloud</h4>
-      Algorithmic problem-solving in <strong>C++</strong> for low-latency backend performance, containerized with <strong>Docker</strong> and deployed on <strong>Microsoft Azure</strong>.
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; DevOps</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,azure,cloudflare,githubactions,git,linux&theme=dark" height="40" alt="Docker, Azure, Cloudflare, GitHub Actions, Git, Linux" />
     </td>
   </tr>
 </table>
 
-<br/>
+## Featured Project
 
----
-
-<div align="center">
-  <h2>AI Tools &amp; Agentic Stack</h2>
-
-  <!-- Racing Glow Border Animation -->
-  <img width="100%" src="./assets/apple-ai-banner.svg" alt="AI-Accelerated Engineering" />
-
-  <br/><br/>
-
-  <!-- Verified Live AI Tool Logos -->
-  <p>
-    <img src="https://img.shields.io/badge/Google%20Antigravity-0071E3?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Gemini-0D0E11?style=for-the-badge&logo=googlegemini&logoColor=64D2FF" alt="Google Gemini" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Claude-0D0E11?style=for-the-badge&logo=claude&logoColor=FF9F0A" alt="Claude AI" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/GitHub%20Copilot-0D0E11?style=for-the-badge&logo=githubcopilot&logoColor=2997FF" alt="GitHub Copilot" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Cursor-0D0E11?style=for-the-badge&logo=cursor&logoColor=F5F5F7" alt="Cursor" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Perplexity-0D0E11?style=for-the-badge&logo=perplexity&logoColor=64D2FF" alt="Perplexity AI" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Anthropic-0D0E11?style=for-the-badge&logo=anthropic&logoColor=F5F5F7" alt="Anthropic" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/Postman-0D0E11?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
-  </p>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <h2>Master Tech Stack</h2>
-  <p><em>Production languages, frameworks, data engines, and cloud tooling.</em></p>
-
-  <table width="100%">
-    <tr>
-      <td align="center" width="50%">
-        <h4>Core Languages</h4>
-        <img src="https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark" alt="C++, JavaScript, TypeScript, Python" />
-      </td>
-      <td align="center" width="50%">
-        <h4>Frontend &amp; UI</h4>
-        <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap&theme=dark" alt="React, HTML5, CSS3, Tailwind, Bootstrap" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <h4>Backend &amp; Databases</h4>
-        <img src="https://skills.syvixor.com/api/icons?i=nodejs,express,mysql,mongodb,redis,zod,passportjs" alt="Node.js, Express, MySQL, MongoDB, Redis, Zod, Passport.js" />
-      </td>
-      <td align="center" width="50%">
-        <h4>Cloud, Containers &amp; DevOps</h4>
-        <img src="https://skills.syvixor.com/api/icons?i=docker,azure,cloudinary,git,linux" alt="Docker, Microsoft Azure, Cloudinary, Git, Linux" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <h2>GitHub Activity &amp; Streak</h2>
-  <p><em>Calibrated to IST (UTC+5:30).</em></p>
-
-  <br/>
-
-  <!-- Streak Card (IST) -->
-  <img width="86%" src="https://streak-stats.demolab.com?user=priyanshu23216&timezone=Asia/Kolkata&hide_border=true&background=000000&ring=0071E3&fire=2997FF&currStreakLabel=2997FF&sideLabels=A1A1A6&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=86868B&stroke=1D1D1F&v=2" alt="GitHub Streak Stats (IST)" />
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <h2>2026 Focus</h2>
-</div>
-
-<table width="100%">
+<table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>01 &middot; Cloud &amp; Containers</strong><br/>
-      Shipping reproducible Node.js + MySQL + Redis workloads with Docker on Microsoft Azure.
-    </td>
-    <td width="33%" valign="top">
-      <strong>02 &middot; Production Security</strong><br/>
-      Hardening stateful auth, payment webhooks, audit trails, and zero-trust RBAC across apps.
-    </td>
-    <td width="33%" valign="top">
-      <strong>03 &middot; C++ DSA &amp; Performance</strong><br/>
-      Writing low-latency, memory-efficient algorithms and scaling high-concurrency backends.
+    <td>
+      <h3><a href="https://github.com/priyanshusinghswe/stayora">Stayora</a></h3>
+      <p>
+        Production full stack hospitality marketplace live at <a href="https://bookstayora.in"><strong>bookstayora.in</strong></a> with dedicated <strong>Guest</strong>, <strong>Host</strong>, and <strong>Admin</strong> portals backed by a <strong>12 table MySQL 8.0 schema</strong>.
+      </p>
+      <ul>
+        <li><strong>Concurrency Safe Booking Engine:</strong> ACID transactions using <code>SELECT ... FOR UPDATE</code> row locks, peak nightly occupancy validation, snapshotted cancellation policies, and automated refund calculations.</li>
+        <li><strong>Layered Security:</strong> Redis sessions with instant revocation (<code>session_version</code>), Local and Google OAuth 2.0 login, 256 bit CSRF tokens (<code>timingSafeEqual</code>), atomic Redis Lua rate limiters, Zod validation, and binary magic byte upload checks.</li>
+        <li><strong>Caching &amp; Cloud CI/CD:</strong> O(1) versioned Redis cache with MySQL fallback, non root Alpine Docker builds, GitHub Actions CI/CD, Azure Container Apps, Azure MySQL Flexible Server, Cloudflare Workers, Cloudinary, and Resend.</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,redis,docker,azure,cloudflare,githubactions&theme=dark" height="34" alt="Stayora Tech Stack" />
+      </p>
     </td>
   </tr>
 </table>
 
-<br/>
+## Quotes I Build By
 
-<div align="center">
-  <blockquote>
-    <em>"Design is not just what it looks like and feels like. Design is how it works."</em> &middot; <strong>Steve Jobs</strong>
-  </blockquote>
-
-  <br/>
-
-  <a href="https://www.linkedin.com/in/priyanshu-singh-97a4782ab/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0071E3?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/priyanshu23216">
-    <img src="https://img.shields.io/badge/Follow%20on%20GitHub-1D1D1F?style=for-the-badge&logo=github&logoColor=F5F5F7" alt="Follow on GitHub" />
-  </a>
-
-  <br/><br/>
-
-  <!-- Flowing Wave Animated Footer -->
-  <img width="100%" src="./assets/apple-footer.svg" alt="Built with Precision by Priyanshu Singh" />
-</div>
+<table>
+  <tr>
+    <td align="center" width="76">
+      <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=apple&logoColor=F5F7FB" height="38" alt="Apple" />
+    </td>
+    <td>
+      <em>"Simple can be harder than complex: you have to work hard to get your thinking clean to make it simple."</em><br/>
+      <strong>Steve Jobs</strong>, Cofounder of Apple
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="76">
+      <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=tesla&logoColor=E82127" height="38" alt="Tesla" />
+    </td>
+    <td>
+      <em>"When something is important enough, you do it even if the odds are not in your favor."</em><br/>
+      <strong>Elon Musk</strong>, CEO of Tesla
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="76">
+      <img src="https://img.shields.io/badge/-131A2E?style=for-the-badge&logo=google&logoColor=4285F4" height="38" alt="Google" />
+    </td>
+    <td>
+      <em>"Always deliver more than expected."</em><br/>
+      <strong>Larry Page</strong>, Cofounder of Google
+    </td>
+  </tr>
+</table>
